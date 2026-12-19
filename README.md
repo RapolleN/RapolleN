@@ -28,12 +28,12 @@
 <div align="center">
  
 <picture>
-  <source srcset="https://github-readme-stats.vercel.app/api?username=RapolleN&show_icons=true&theme=catppuccin_mocha&hide_border=true&count_private=true&include_all_commits=true" />
-  <img alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=RapolleN&show_icons=true&theme=catppuccin_mocha&hide_border=true" />
+  <source srcset="https://github-readme-stats.vercel.app/api?username=RapolleN&show_icons=true&theme=catppuccin_mocha&hide_border=false&count_private=true&include_all_commits=true" />
+  <img width="100%" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=RapolleN&show_icons=true&theme=catppuccin_mocha&hide_border=false" />
 </picture>
 <picture>
-  <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=RapolleN&layout=compact&theme=catppuccin_mocha&hide_border=true&langs_count=8" />
-  <img alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RapolleN&layout=compact&theme=catppuccin_mocha&hide_border=true" />
+  <source srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=RapolleN&layout=compact&theme=catppuccin_mocha&hide_border=false&langs_count=8" />
+  <img width="100%" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RapolleN&layout=compact&theme=catppuccin_mocha&hide_border=false" />
 </picture>
 
 </div>
