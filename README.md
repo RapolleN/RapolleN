@@ -44,11 +44,8 @@
  
 <div align="center">
  
-<a href="https://github.com/RapolleN/skulk">
+<a href="https://github.com/RapolleN/Skulk">
   <img alt="Projeto 1" src="https://github-readme-stats.vercel.app/api/pin/?username=RapolleN&repo=skulk&theme=catppuccin_mocha&hide_border=false" />
-</a>
-<a href="https://github.com/RapolleN/Skulk.cms">
-  <img alt="Projeto 2" src="https://github-readme-stats.vercel.app/api/pin/?username=RapolleN&repo=Skulk.cms&theme=catppuccin_mocha&hide_border=false" />
 </a>
 <a href="https://github.com/RapolleN/Toca">
   <img alt="Projeto 3" src="https://github-readme-stats.vercel.app/api/pin/?username=RapolleN&repo=Toca&theme=catppuccin_mocha&hide_border=false" />
