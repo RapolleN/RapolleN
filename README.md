@@ -45,10 +45,10 @@
 <div align="center">
  
 <a href="https://github.com/RapolleN/Skulk">
-  <img alt="Projeto 1" src="https://github-readme-stats.vercel.app/api/pin/?username=RapolleN&repo=skulk&theme=catppuccin_mocha&hide_border=false" />
+  <img alt="Projeto 1" src="https://github-readme-stats.vercel.app/api/pin/?username=RapolleN&repo=skulk&theme=catppuccin_mocha&hide_border=false&description_lines_count=2" />
 </a>
 <a href="https://github.com/RapolleN/Toca">
-  <img alt="Projeto 3" src="https://github-readme-stats.vercel.app/api/pin/?username=RapolleN&repo=Toca&theme=catppuccin_mocha&hide_border=false" />
+  <img alt="Projeto 3" src="https://github-readme-stats.vercel.app/api/pin/?username=RapolleN&repo=Toca&theme=catppuccin_mocha&hide_border=false&description_lines_count=2" />
 </a>
  
 </div>
